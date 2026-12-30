@@ -1,3 +1,6 @@
-body{
-  background-color: black;
+body {
+  margin: 0;
+  background: linear-gradient(160deg, #0f2027 0%, #203a5c 55%, #2c6e7f 100%) fixed;
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, sans-serif;
 }

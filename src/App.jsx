@@ -1,9 +1,8 @@
 import './App.css';
-import './components/to-do-listCard';
-import toDoList from './components/to-do-listCard';
+import ToDoList from './components/to-do-listCard';
 
 function App() {
-  return toDoList();
+  return <ToDoList />;
 }
 
 export default App;
