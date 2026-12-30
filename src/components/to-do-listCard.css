@@ -127,3 +127,63 @@ input[type='checkbox'] { accent-color: #5eead4; }
 .garb { width: 1.2rem; height: 1.2rem; padding: 2px; box-sizing: content-box; border-radius: 8px; background: #fff; }
 @keyframes rise { from { opacity: 0; transform: translateY(12px); } }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+
+/* phones: fill the screen with bigger text */
+@media (max-width: 600px), (pointer: coarse) and (min-width: 600px) and (max-aspect-ratio: 3/5) {
+  .main { padding: 10px; align-items: stretch; }
+  .main_CardContainer { max-width: none; padding: 24px 16px; }
+  .headcont { gap: 12px; margin-bottom: 22px; }
+  h2 { font-size: 9vw; }
+  .check { width: 11vw; height: 11vw; }
+  .inputcont { flex-direction: column; gap: 12px; }
+  .inputuser { flex: none; width: 100%; padding: 20px; font-size: 1.35rem; }
+  .add { padding: 20px; font-size: 1.35rem; }
+  #error { font-size: 1.1rem; }
+  .tasks { gap: 12px; }
+  .listcont label { padding: 20px 0; font-size: 1.35rem; gap: 14px; }
+  input[type='checkbox'] { width: 1.8rem; height: 1.8rem; }
+  .garb { width: 1.7rem; height: 1.7rem; }
+}
+@media (pointer: coarse) and (min-width: 600px) and (max-aspect-ratio: 3/5) {
+  html { zoom: 2.2; }
+  .main { min-height: 100%; }
+  html, body, #root { height: 100%; }
+}
+
+/* app-style: edge to edge on phones */
+@media (max-width: 600px), (pointer: coarse) and (min-width: 600px) and (max-aspect-ratio: 3/5) {
+  .main { padding: 0; }
+  .main_CardContainer { border: 0; border-radius: 0; box-shadow: none; background: transparent; backdrop-filter: none; }
+}
+@media (pointer: coarse) and (min-width: 600px) and (max-aspect-ratio: 3/5) { h2 { font-size: 34px; } .check { width: 42px; height: 42px; } }
+
+/* normal app sizes */
+@media (max-width: 600px), (pointer: coarse) and (min-width: 600px) and (max-aspect-ratio: 3/5) {
+  .main_CardContainer { padding: 24px 16px; }
+  .headcont { gap: 8px; margin-bottom: 16px; }
+  h2 { font-size: 1.5rem; }
+  .check { width: 2rem; height: 2rem; }
+  .inputcont { flex-direction: row; gap: 8px; }
+  .inputuser { flex: 1; width: auto; min-width: 0; padding: 14px 16px; font-size: 16px; }
+  .add { padding: 0 22px; font-size: 1rem; }
+  #error { font-size: 0.85rem; }
+  .tasks { gap: 10px; }
+  .listcont label { padding: 14px 0; font-size: 1rem; gap: 10px; }
+  input[type='checkbox'] { width: 1.3rem; height: 1.3rem; }
+  .garb { width: 1.2rem; height: 1.2rem; }
+}
+@media (pointer: coarse) and (min-width: 600px) and (max-aspect-ratio: 3/5) { html { zoom: 1.8; } }
+
+/* compact */
+@media (max-width: 600px), (pointer: coarse) and (min-width: 600px) and (max-aspect-ratio: 3/5) {
+  .main_CardContainer { max-width: 320px; }
+  h2 { font-size: 1.25rem; }
+  .check { width: 1.6rem; height: 1.6rem; }
+  .inputuser { padding: 10px 14px; }
+  .add { padding: 0 16px; font-size: 0.85rem; border-radius: 12px; }
+  .inputuser, .listcont { border-radius: 12px; }
+  .listcont label { padding: 10px 0; font-size: 0.9rem; }
+  input[type='checkbox'] { width: 1.1rem; height: 1.1rem; }
+  .garb { width: 1rem; height: 1rem; }
+}
+@media (pointer: coarse) and (min-width: 600px) and (max-aspect-ratio: 3/5) { html { zoom: 1.5; } }
